@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жар & Лаваш — шаурма на углях</title>
+  <meta name="description" content="Шаурма на углях на Чистых прудах. Меню с ценами, заказ по телефону, в Telegram и WhatsApp. Открыто с 10:00 до 23:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">🔥</span>
+        <span class="logo__text">Жар <i>&</i> Лаваш</span>
+      </a>
+      <nav class="nav">
+        <a href="#menu">Меню</a>
+        <a href="#promo">Акции</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="header__phone js-phone-link" href="#"><span class="js-phone"></span></a>
+        <button class="cart-btn js-open-cart" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+          <span class="cart-btn__count js-cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="status js-status"><span class="status__dot"></span><span class="js-status-text">Проверяем время работы…</span></div>
+        <h1>Шаурма <span class="accent">на углях</span>,<br>как надо</h1>
+        <p class="hero__lead">Мясо маринуем сами, лаваш привозим каждое утро, готовим при вас за 7 минут. Заберите сами или закажите доставку в радиусе 2 км.</p>
+        <div class="hero__buttons">
+          <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+          <a href="#" class="btn btn--ghost js-phone-link">📞 Позвонить</a>
+        </div>
+        <div class="hero__stats">
+          <div><b>4,9</b><span>★ на Яндекс Картах</span></div>
+          <div><b>7 мин</b><span>среднее время готовки</span></div>
+          <div><b>с 2019</b><span>кормим район</span></div>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__wrap js-hero-art"></div>
+        <div class="chip chip--1">🌶️ Острая «Жар»</div>
+        <div class="chip chip--2">🧀 Сырный лаваш</div>
+        <div class="chip chip--3">🔥 Угли, не гриль</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="features">
+    <div class="container features__grid">
+      <div class="feature"><span>🥩</span><div><b>Своё мясо</b><p>Маринуем курицу и говядину по своему рецепту 12 часов</p></div></div>
+      <div class="feature"><span>🫓</span><div><b>Свежий лаваш</b><p>Обычный и сырный, каждое утро из соседней пекарни</p></div></div>
+      <div class="feature"><span>🛵</span><div><b>Доставка</b><p>Бесплатно от <b class="js-delivery-from"></b> ₽ в радиусе 2 км</p></div></div>
+      <div class="feature"><span>💳</span><div><b>Удобно платить</b><p>Карта, наличные, СБП, перевод курьеру</p></div></div>
+    </div>
+  </section>
+
+  <!-- МЕНЮ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <h2>Меню</h2>
+        <p>Цены и наличие актуальны на сегодня. Выберите размер — цена и вес обновятся.</p>
+      </div>
+      <div class="menu__toolbar">
+        <div class="tabs js-tabs"></div>
+        <label class="toggle">
+          <input type="checkbox" class="js-hide-unavailable">
+          <span class="toggle__track"></span>
+          Только в наличии
+        </label>
+      </div>
+      <div class="menu__grid js-menu"></div>
+    </div>
+  </section>
+
+  <!-- АКЦИИ -->
+  <section class="promo" id="promo">
+    <div class="container promo__grid">
+      <div class="promo__card promo__card--main">
+        <span class="promo__label">Комбо дня</span>
+        <h3>Шаурма + фри + напиток</h3>
+        <p>Классическая стандарт, маленький фри и айран 0,3 л</p>
+        <div class="promo__price"><s>530 ₽</s> <b>449 ₽</b></div>
+        <button class="btn btn--dark js-add-combo">Добавить комбо</button>
+      </div>
+      <div class="promo__card">
+        <span class="promo__label">Карта гостя</span>
+        <h3>Каждая 10-я шаурма в подарок</h3>
+        <p>Попросите кассира поставить штамп. Карточка бесплатная.</p>
+      </div>
+      <div class="promo__card">
+        <span class="promo__label">Будни, 12:00–15:00</span>
+        <h3>−15% на большие шаурмы</h3>
+        <p>Скидка действует в зале и на самовывоз.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2>Что говорят гости</h2>
+        <p>Отзывы с Яндекс Карт и 2ГИС</p>
+      </div>
+      <div class="reviews__grid">
+        <figure class="review">
+          <div class="review__stars">★★★★★</div>
+          <blockquote>Лучшая шаурма в районе, без шуток. Мясо реально с углей, чувствуется дымок. Сырный лаваш — отдельная любовь.</blockquote>
+          <figcaption><span class="avatar">А</span> Алексей · Яндекс Карты</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars">★★★★★</div>
+          <blockquote>Заказываю на работу пару раз в неделю. Привозят горячую, курьер всегда звонит заранее. Фалафель огонь!</blockquote>
+          <figcaption><span class="avatar">М</span> Марина · 2ГИС</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars">★★★★☆</div>
+          <blockquote>Очень вкусно и порции честные. В обед бывает очередь, но готовят быстро. Острая «Жар» реально острая :)</blockquote>
+          <figcaption><span class="avatar">Д</span> Дмитрий · Яндекс Карты</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ И КАРТА -->
+  <section class="contacts" id="contacts">
+    <div class="container contacts__grid">
+      <div class="contacts__info">
+        <h2>Как нас найти</h2>
+        <div class="contact-row"><span>📍</span><div><b class="js-address"></b><p>3 минуты от метро «Чистые пруды»</p></div></div>
+        <div class="contact-row"><span>🕙</span><div><b class="js-hours"></b><p>Без выходных</p></div></div>
+        <div class="contact-row"><span>📞</span><div><a class="js-phone-link"><b class="js-phone"></b></a><p>Звоните, примем заказ заранее</p></div></div>
+        <div class="contacts__buttons">
+          <a class="btn btn--primary js-route" target="_blank" rel="noopener">Проложить маршрут</a>
+          <a class="btn btn--ghost js-tg" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn btn--ghost js-wa" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="contacts__map">
+        <iframe class="js-map" title="Карта" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span class="js-year"></span> Жар & Лаваш</span>
+      <span class="footer__note">Демо-сайт. Заведение, отзывы и контакты вымышленные.</span>
+    </div>
+  </footer>
+
+  <!-- НИЖНЯЯ ПАНЕЛЬ НА ТЕЛЕФОНЕ -->
+  <div class="mobile-bar">
+    <a class="btn btn--ghost js-phone-link">📞 Позвонить</a>
+    <button class="btn btn--primary js-open-cart">Корзина · <span class="js-cart-total">0</span> ₽</button>
+  </div>
+
+  <!-- КОРЗИНА -->
+  <div class="overlay js-overlay"></div>
+  <aside class="cart js-cart" aria-label="Корзина">
+    <div class="cart__head">
+      <h3>Ваш заказ</h3>
+      <button class="icon-btn js-close-cart" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart__items js-cart-items"></div>
+    <div class="cart__form js-cart-form">
+      <div class="seg js-mode">
+        <button data-mode="pickup" class="is-active">Самовывоз</button>
+        <button data-mode="delivery">Доставка</button>
+      </div>
+      <input class="input js-name" placeholder="Ваше имя">
+      <input class="input js-address-input" placeholder="Адрес доставки" hidden>
+      <textarea class="input js-comment" rows="2" placeholder="Комментарий: без лука, побольше соуса…"></textarea>
+      <div class="cart__total"><span>Итого</span><b><span class="js-cart-total">0</span> ₽</b></div>
+      <p class="cart__hint js-cart-hint"></p>
+      <div class="cart__send">
+        <button class="btn btn--primary js-send-wa">Отправить в WhatsApp</button>
+        <button class="btn btn--ghost js-send-tg">Отправить в Telegram</button>
+        <a class="btn btn--ghost js-phone-link">Позвонить и продиктовать</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast js-toast"></div>
+
+  <script src="menu.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
