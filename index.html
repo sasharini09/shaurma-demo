@@ -20,8 +20,8 @@
         <span class="logo__text">Жар <i>&</i> Лаваш</span>
       </a>
       <nav class="nav">
-        <a href="#menu">Меню</a>
         <a href="#promo">Акции</a>
+        <a href="#menu">Меню</a>
         <a href="#reviews">Отзывы</a>
         <a href="#contacts">Контакты</a>
       </nav>
@@ -72,25 +72,6 @@
     </div>
   </section>
 
-  <!-- МЕНЮ -->
-  <section class="menu" id="menu">
-    <div class="container">
-      <div class="section-head">
-        <h2>Меню</h2>
-        <p>Цены и наличие актуальны на сегодня. Выберите размер — цена и вес обновятся.</p>
-      </div>
-      <div class="menu__toolbar">
-        <div class="tabs js-tabs"></div>
-        <label class="toggle">
-          <input type="checkbox" class="js-hide-unavailable">
-          <span class="toggle__track"></span>
-          Только в наличии
-        </label>
-      </div>
-      <div class="menu__grid js-menu"></div>
-    </div>
-  </section>
-
   <!-- АКЦИИ -->
   <section class="promo" id="promo">
     <div class="container promo__grid">
@@ -111,6 +92,25 @@
         <h3>−15% на большие шаурмы</h3>
         <p>Скидка действует в зале и на самовывоз.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- МЕНЮ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <h2>Меню</h2>
+        <p>Цены и наличие актуальны на сегодня. Выберите размер — цена и вес обновятся.</p>
+      </div>
+      <div class="menu__toolbar">
+        <div class="tabs js-tabs"></div>
+        <label class="toggle">
+          <input type="checkbox" class="js-hide-unavailable">
+          <span class="toggle__track"></span>
+          Только в наличии
+        </label>
+      </div>
+      <div class="menu__grid js-menu"></div>
     </div>
   </section>
 
@@ -179,6 +179,7 @@
   <aside class="cart js-cart" aria-label="Корзина">
     <div class="cart__head">
       <h3>Ваш заказ</h3>
+      <button class="clear-btn js-clear-cart" hidden>Очистить</button>
       <button class="icon-btn js-close-cart" aria-label="Закрыть">✕</button>
     </div>
     <div class="cart__items js-cart-items"></div>

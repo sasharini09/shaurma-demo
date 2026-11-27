@@ -275,6 +275,7 @@ function updateCart() {
     hint.textContent = `Для доставки добавьте ещё на ${rub(CAFE.deliveryFrom - total)} ₽`;
   } else hint.textContent = "";
   $(".js-cart-form").style.display = state.cart.length ? "" : "none";
+  $(".js-clear-cart").hidden = !state.cart.length;
 }
 
 function orderText() {
@@ -362,6 +363,16 @@ function bindEvents() {
 
   $$(".js-open-cart").forEach((b) => b.addEventListener("click", () => openCart(true)));
   $(".js-close-cart").addEventListener("click", () => openCart(false));
+
+  // Кнопка «Очистить»: удаляет всё из корзины
+  $(".js-clear-cart").addEventListener("click", () => {
+    const ids = state.cart.map((r) => r.id);
+    state.cart = [];
+    saveCart();
+    updateCart();
+    ids.forEach(rerenderCard);
+    toast("Корзина очищена");
+  });
   $(".js-overlay").addEventListener("click", () => openCart(false));
   document.addEventListener("keydown", (e) => e.key === "Escape" && openCart(false));
 

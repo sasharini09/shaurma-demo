@@ -184,7 +184,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.1; letter-spacing: -0
 }
 
 /* ===== Акции ===== */
-.promo { padding: 20px 0 80px; }
+.promo { padding: 0 0 56px; }
 .promo__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; }
 .promo__card { padding: 30px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
 .promo__card--main { background: linear-gradient(135deg, var(--accent), #ff8a3d 60%, var(--accent-2)); color: #1a0d05; border: 0; }
@@ -231,6 +231,10 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.1; letter-spacing: -0
 }
 .cart.is-open { transform: none; }
 .cart__head { display: flex; justify-content: space-between; align-items: center; padding: 22px 24px; border-bottom: 1px solid var(--line); }
+.cart__head h3 { margin-right: auto; }
+.cart__head { gap: 10px; }
+.clear-btn { padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); }
+.clear-btn:hover { color: #fff; border-color: var(--accent); background: rgba(255,90,31,.12); }
 .icon-btn { width: 38px; height: 38px; border-radius: 50%; background: var(--surface-2); }
 .cart__items { flex: 1; overflow-y: auto; padding: 12px 24px; }
 .cart__empty { text-align: center; color: var(--muted); padding: 60px 0; }
